@@ -12,7 +12,7 @@
 
 2. `git add .`: Telling git to add all files you've just worked on to your commit
 
-3. `git commit "enter title"`: Commits your code/updates to the main repo. Ensure to name it wisely.
+3. `git commit -m "enter title"`: Commits your code/updates to the main repo. Ensure to name it wisely.
 
 4. `git push`: Pushes your commits to the main repo for others to pull to see and work with.
 

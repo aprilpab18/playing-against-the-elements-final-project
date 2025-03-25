@@ -16,6 +16,15 @@
 
 4. `git push`: Pushes your commits to the main repo for others to pull to see and work with.
 
+## Adding folders
+1. `cd (insert path address)`: Navigate to where you want to add the folder
+
+2. `mkdir (insert name)`: Making the folder
+
+3. `ls`: Verify that it worked
+
+4. Continue with steps 2 - 4 from Go-To Git Commands
+
 ## Other Usefull Commands
 - `ls`: Shows all files
 - `cd foldername`: Changes into a folder

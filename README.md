@@ -37,8 +37,9 @@ These are the Go-To Git Commands (in order) of how to get started when working o
 - `cd foldername`: Changes into a folder
 - `pwd`: Shows your current path (where you are)
 - `jupyter notebook`: Launches the notebook interface (if Jupyter is installed)
-- `git status`: If you want to see your current progress and to check if what you're doing is being tracked
 
+### Use `git status` to check what’s going on
+It tells you what files are modified, staged, or untracked. 
 
 ### Keep Commit Messages Short but Clear
 Use action-based messages like:
@@ -48,9 +49,6 @@ Use action-based messages like:
 
 ### Avoid working on the same file as someone else
 Especially for notebooks — it's hard to merge them. Coordinate with teammates to avoid overlap.
-
-### Use `git status` to check what’s going on
-It tells you what files are modified, staged, or untracked. 
 
 ### Ask before resolving conflicts
 If Git shows a conflict (usually in notebooks), talk to your teammate before choosing what to keep.

@@ -7,12 +7,17 @@
     4. If you're unsure of anything git-related, don't be shy to ask! :)
     5. Try to use GitBash for any git control
 
-## Go-To Git Commands (in order)
-1. `git pull`: Updates your local repo with the main repo to ensure everyone's code is up to date with others' code
+## Getting started
+These are the Go-To Git Commands (in order) of how to get started when working on our project
+1. `cd comp30780_group2`: Go into our project folder first in terminal to get started
 
-2. `git add .`: Telling git to add all files you've just worked on to your commit
+2. `git pull`: Updates your local repo with the main repo to ensure everyone's code is up to date with others' code
 
-3. `git commit -m "enter title"`: Commits your code/updates to the main repo. Ensure to name it wisely.
+3. Start working on code in your Jupyter Notebook/Jupyter Lab as normal inside the comp30780_group2 folder
+
+4. `git add .`: When finished your tasks, tell git to add all files you've just worked on to your commit to the main repo
+
+5. `git commit -m "enter title"`: Adds a message or title to your commit. Ensure to name it wisely.
 
 4. `git push`: Pushes your commits to the main repo for others to pull to see and work with.
 
@@ -21,15 +26,18 @@
 
 2. `mkdir (insert name)`: Making the folder
 
-3. `ls`: Verify that it worked
+3. `touch (folder name)/.gitkeep`: Optional! If you want to push an **empty** folder, to make it appear in git for everyone to see you need to add a `.gitkeep` which is just normal practice to put something in an empty folder. If unsure just text me (April). 
 
-4. Continue with steps 2 - 4 from Go-To Git Commands
+4. `ls`: Verify that it worked
+
+5. Continue with steps from Go-To Git Commands
 
 ## Other Usefull Commands
 - `ls`: Shows all files
 - `cd foldername`: Changes into a folder
 - `pwd`: Shows your current path (where you are)
 - `jupyter notebook`: Launches the notebook interface (if Jupyter is installed)
+- `git status`: If you want to see your current progress and to check if what you're doing is being tracked
 
 
 ### Keep Commit Messages Short but Clear

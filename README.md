@@ -1,4 +1,11 @@
-# comp30780_group2
+# comp30780_group2 
+
+## Where to Find Things
+- **Task Checklist:** https://docs.google.com/spreadsheets/d/1-QJwxGXTGF0Baz0Dyf3BR-lWxEtI_Vfsv9we4skea_c/edit?usp=sharing
+
+A Google Sheet task list with several sheets used for tracking our progress and communicating our progress with each other in terms of the project coding itself, the status updates and proposals and agenda emails to the demonstrator
+
+- **Project Directory:** comp30780_group2
 
 ## Git Ground Rules
     1. Communicate with each other before making big update decisions
@@ -17,7 +24,7 @@ These are the Go-To Git Commands (in order) of how to get started when working o
 
 4. `git add .`: When finished your tasks, tell git to add all files you've just worked on to your commit to the main repo
 
-5. `git commit -m "enter title"`: Adds a message or title to your commit. Ensure to name it wisely.
+5. `git commit -m "(insert message)"`: Adds a message or title to your commit. Ensure to name it wisely.
 
 4. `git push`: Pushes your commits to the main repo for others to pull to see and work with.
 

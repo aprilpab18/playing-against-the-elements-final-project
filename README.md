@@ -37,6 +37,8 @@ These are the Go-To Git Commands (in order) of how to get started when working o
 3. `git pull --rebase`: Rebase your changes on top of the latest `main`.
 This reapplies your changes on top of what's already there. 
 
+4. `git push`
+
 ## Adding folders
 1. `cd (insert path address)`: Navigate to where you want to add the folder
 

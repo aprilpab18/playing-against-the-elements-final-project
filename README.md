@@ -28,6 +28,15 @@ These are the Go-To Git Commands (in order) of how to get started when working o
 
 4. `git push`: Pushes your commits to the main repo for others to pull to see and work with.
 
+## Forgot to `git pull` and need to push?
+1. `git status`: Check your work so far
+
+2. `git add .`: Add your changes
+   `git commit -m "(insert message)"`: And commit
+
+3. `git pull --rebase`: Rebase your changes on top of the latest `main`.
+This reapplies your changes on top of what's already there. 
+
 ## Adding folders
 1. `cd (insert path address)`: Navigate to where you want to add the folder
 

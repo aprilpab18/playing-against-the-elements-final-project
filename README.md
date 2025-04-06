@@ -50,6 +50,22 @@ This reapplies your changes on top of what's already there.
 
 5. Continue with steps from Go-To Git Commands
 
+## Want To Use a Branch?
+1. `git checkout -b (insert name)`: Creates a new branch and switches you to it
+
+2. `git push -u origin (insert name)`: Pushes branch to GitLab
+
+3. Start working on code in your Jupyter Notebook/Jupyter Lab as normal inside the comp30780_group2 folder
+
+4. Do the usual `git add .`, `git commit -m ""` & `git push` to push your changes to **your branch**.
+
+5. (Recommended): Go to GitLab to create a **New Merge Request** and follow instructions there.
+
+6. `git checkout main`: Go back to the original `main` branch in your terminal
+
+7. `git branch -d (insert name)`: Delete your branch locally
+
+
 ## Other Usefull Commands
 - `ls`: Shows all files
 - `cd foldername`: Changes into a folder

@@ -5,7 +5,7 @@ Match ID,Venue,Latitude,Longitude
 2396,Dunedin Stadium,28.00363,-82.78677
 4394,Sky Stadium,-41.27308,174.78583
 3374,Eden Park,35.10908,128.96331
-9970,Waikato Stadium,-37.78106,175.26845
+9970,Auckland Airport,-38.73823,176.08021
 4045,Brisbane Stadium,-27.48584,153.0381
 2288,Perth Oval,-31.95985,115.87961
 5052,Sky Stadium,-41.27308,174.78583
@@ -16,12 +16,12 @@ Match ID,Venue,Latitude,Longitude
 3240,Coopers Stadium,-34.91979,138.63039
 9865,Allianz Stadium,48.21891,11.62459
 7282,Sky Stadium,-41.27308,174.78583
-8890,Waikato Stadium,-37.78106,175.26845
+8890,Auckland Airport,-38.73823,176.08021
 5497,Dunedin Stadium,28.00363,-82.78677
 3479,Eden Park,35.10908,128.96331
 5523,Perth Oval,-31.95985,115.87961
 6978,Sky Stadium,-41.27308,174.78583
-5826,Waikato Stadium,-37.78106,175.26845
+5826,Auckland Airport,-38.73823,176.08021
 4261,Brisbane Stadium,-27.48584,153.0381
 6237,Dunedin Stadium,28.00363,-82.78677
 8355,Allianz Stadium,48.21891,11.62459
@@ -33,7 +33,7 @@ Match ID,Venue,Latitude,Longitude
 2944,Dunedin Stadium,28.00363,-82.78677
 9718,Eden Park,35.10908,128.96331
 3549,Allianz Stadium,48.21891,11.62459
-9910,Waikato Stadium,-37.78106,175.26845
+9910,Auckland Airport,-38.73823,176.08021
 1060,Sky Stadium,-41.27308,174.78583
 6580,Brisbane Stadium,-27.48584,153.0381
 6412,AAMI Park,-34.87999,138.49539
@@ -42,7 +42,7 @@ Match ID,Venue,Latitude,Longitude
 8672,Eden Park,35.10908,128.96331
 2761,Coopers Stadium,-34.91979,138.63039
 1256,Sky Stadium,-41.27308,174.78583
-7929,Waikato Stadium,-37.78106,175.26845
+7929,Auckland Airport,-38.73823,176.08021
 2916,Allianz Stadium,48.21891,11.62459
 2291,AAMI Park,-34.87999,138.49539
 3902,Perth Oval,-31.95985,115.87961
@@ -69,7 +69,7 @@ Match ID,Venue,Latitude,Longitude
 2076,Cherry Red Records Fans' Stadium,51.4051,-0.28193
 3358,"Munich, Germany",48.13743,11.57549
 1486,Zinkensdamms idrottsplats,59.31561,18.05019
-7843,Manchester England,42.99564,-71.45479
+7843,Manchester Airport,53.35374,-2.27495
 2667,Intility Arena,59.91773,10.80683
 5967,St. Pölten,48.2,15.63333
 1083,Turin Italy,45.07049,7.68682
@@ -81,7 +81,7 @@ Match ID,Venue,Latitude,Longitude
 2581,Enschede Netherlands,52.21833,6.89583
 3116,Amsterdam,52.37403,4.88969
 5526,Turin Italy,45.07049,7.68682
-9220,Manchester England,42.99564,-71.45479
+9220,Manchester Airport,53.35374,-2.27495
 8638,"Munich, Germany",48.13743,11.57549
 3079,Estadio Alfredo Di Stéfano,40.47694,-3.61413
 5693,Celtic Park,55.8492,-4.2052
@@ -101,7 +101,7 @@ Match ID,Venue,Latitude,Longitude
 7523,Ataturk Olympic Stadium,41.0744,28.765
 2561,"Munich, Germany",48.13743,11.57549
 5186,Intility Arena,59.91773,10.80683
-1638,Manchester England,42.99564,-71.45479
+1638,Manchester Airport,53.35374,-2.27495
 4729,3Arena,53.34735,-6.22836
 4246,Estadio Alfredo Di Stéfano,40.47694,-3.61413
 3966,Enschede Netherlands,52.21833,6.89583
@@ -109,17 +109,17 @@ Match ID,Venue,Latitude,Longitude
 9435,Décines-Charpieu France,45.76873,4.95883
 7010,Vienna,48.20849,16.37208
 9943,Estadi Olímpic Lluís Companys,41.36475,2.15561
-2344,Meadow Park,54.45019,-109.00155
+2344,London Weather Station,51.51667,-0.11667
 7721,Turin Italy,45.07049,7.68682
 5816,Estadio Alfredo Di Stéfano,40.47694,-3.61413
 4712,"Munich, Germany",48.13743,11.57549
 5744,Wolfsburg Germany,52.42452,10.7815
-1137,Manchester England,42.99564,-71.45479
+1137,Manchester Airport,53.35374,-2.27495
 6675,Décines-Charpieu France,45.76873,4.95883
 6083,Emirates Stadium,51.5551,-0.1084
 8965,Amsterdam,52.37403,4.88969
 9605,Stamford Bridge,41.1176,-73.4079
-2500,Al Khor Qatar,25.68389,51.50583
+2500,Lusail,25.48594,51.45445
 7324,Khalifa International Stadium,25.26356,51.44804
 9357,Doha Qatar,25.28545,51.53096
 2300,Al Rayyan,25.29194,51.42444
@@ -127,7 +127,7 @@ Match ID,Venue,Latitude,Longitude
 3595,Al Rayyan,25.29194,51.42444
 3679,Doha Qatar,25.28545,51.53096
 5373,Al Wakrah,25.17151,51.60337
-8715,Al Khor Qatar,25.68389,51.50583
+8715,Lusail,25.48594,51.45445
 1274,Khalifa International Stadium,25.26356,51.44804
 1305,Doha Qatar,25.28545,51.53096
 1915,Al Rayyan,25.29194,51.42444
@@ -138,7 +138,7 @@ Match ID,Venue,Latitude,Longitude
 4789,Al Rayyan,25.29194,51.42444
 3067,Doha Qatar,25.28545,51.53096
 6667,Khalifa International Stadium,25.26356,51.44804
-6348,Al Khor Qatar,25.68389,51.50583
+6348,Lusail,25.48594,51.45445
 2341,Al Wakrah,25.17151,51.60337
 7352,Al Rayyan,25.29194,51.42444
 2448,Doha Qatar,25.28545,51.53096
@@ -146,12 +146,12 @@ Match ID,Venue,Latitude,Longitude
 5097,Al Rayyan,25.29194,51.42444
 5710,Doha Qatar,25.28545,51.53096
 2020,Khalifa International Stadium,25.26356,51.44804
-1691,Al Khor Qatar,25.68389,51.50583
+1691,Lusail,25.48594,51.45445
 4111,Al Wakrah,25.17151,51.60337
 3088,Al Rayyan,25.29194,51.42444
 7449,Doha Qatar,25.28545,51.53096
 7409,Lusail,25.48594,51.45445
-5347,Al Khor Qatar,25.68389,51.50583
+5347,Lusail,25.48594,51.45445
 9346,Khalifa International Stadium,25.26356,51.44804
 7551,Al Rayyan,25.29194,51.42444
 5852,Doha Qatar,25.28545,51.53096
@@ -162,7 +162,7 @@ Match ID,Venue,Latitude,Longitude
 5121,Al Rayyan,25.29194,51.42444
 9733,Doha Qatar,25.28545,51.53096
 2090,Khalifa International Stadium,25.26356,51.44804
-2280,Al Khor Qatar,25.68389,51.50583
+2280,Lusail,25.48594,51.45445
 6986,Al Rayyan,25.29194,51.42444
 8717,Al Wakrah,25.17151,51.60337
 3178,Lusail,25.48594,51.45445
@@ -170,7 +170,7 @@ Match ID,Venue,Latitude,Longitude
 8907,Khalifa International Stadium,25.26356,51.44804
 9484,Al Rayyan,25.29194,51.42444
 3460,Doha Qatar,25.28545,51.53096
-5678,Al Khor Qatar,25.68389,51.50583
+5678,Lusail,25.48594,51.45445
 3404,Al Wakrah,25.17151,51.60337
 7866,Doha Qatar,25.28545,51.53096
 9654,Al Rayyan,25.29194,51.42444
@@ -178,9 +178,9 @@ Match ID,Venue,Latitude,Longitude
 2730,Al Rayyan,25.29194,51.42444
 2390,Lusail,25.48594,51.45445
 8418,Doha Qatar,25.28545,51.53096
-7727,Al Khor Qatar,25.68389,51.50583
+7727,Lusail,25.48594,51.45445
 3061,Lusail,25.48594,51.45445
-8069,Al Khor Qatar,25.68389,51.50583
+8069,Lusail,25.48594,51.45445
 1832,Khalifa International Stadium,25.26356,51.44804
 2661,Lusail,25.48594,51.45445
 3341,Stadion Wankdorf,46.96312,7.46486

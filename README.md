@@ -5,7 +5,44 @@
 
 A Google Sheet task list with several sheets used for tracking our progress and communicating our progress with each other in terms of the project coding itself, the status updates and proposals and agenda emails to the demonstrator
 
-- **Project Directory:** comp30780_group2
+
+## 📁 Project Directory
+
+```text
+comp30780_group2/
+│   # Practice notebooks for exploring data sources
+├── 000_practice/                         
+│   ├── fbref_practice.ipynb
+│   ├── geonames_practice.ipynb
+│   └── meteostat_practice.ipynb
+│
+│   # All data-related folders
+├── 100_data/                             
+│   ├── 110_scraping/
+│   ├── 120_datasets/
+│   │   ├── raw/
+│   │   └── cleaned/
+│   └── 130_cleaning/ # Scripts or notebooks for cleaning data 
+│                    
+│   # Main analysis notebooks by research question
+├── 200_analysis/                         
+│   ├── 200_general_analysis/
+│   │   └── 01_heat_index_analysis.ipynb  # Weather-related heat index analysis
+│   ├── rq1_210_technical/
+│   │   ├── 211_cleaning/                 # Cleaning steps for RQ1 datasets
+│   │   └── 212_binning_data/             # Binning logic for technical variables
+│   ├── rq2_220_discipline/
+│   └── rq3_230_men_vs_women/
+│
+│   # Output Graphs
+├── 300_results/                          
+│   ├── 310_rq1_technical/
+│   ├── 320_rq2_discipline/
+│   └── 330_rq3_men_vs_women/
+│
+└── README.md
+
+```
 
 ## Git Ground Rules
     1. Communicate with each other before making big update decisions
@@ -71,62 +108,3 @@ This reapplies your changes on top of what's already there.
 - `cd foldername`: Changes into a folder
 - `pwd`: Shows your current path (where you are)
 - `jupyter notebook`: Launches the notebook interface (if Jupyter is installed)
-
-### Use `git status` to check what’s going on
-It tells you what files are modified, staged, or untracked. 
-
-### Keep Commit Messages Short but Clear
-Use action-based messages like:
-- Add new notebook for data cleaning
-- Fix bug in analysis script
-- Update README with Git tips
-
-### Avoid working on the same file as someone else
-Especially for notebooks — it's hard to merge them. Coordinate with teammates to avoid overlap.
-
-### Ask before resolving conflicts
-If Git shows a conflict (usually in notebooks), talk to your teammate before choosing what to keep.
-
-### Add your files
-
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/ee/gitlab-basics/add-file.html#add-a-file-using-the-command-line) or push an existing Git repository with the following command:
-
-```
-cd existing_repo
-git remote add origin https://csgitlab.ucd.ie/aprilpab18/comp30780_group2.git
-git branch -M main
-git push -uf origin main
-```
-
-
-### Collaborate with your team
-
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/ee/user/project/merge_requests/merge_when_pipeline_succeeds.html)
-
-### Test and Deploy
-
-Use the built-in continuous integration in GitLab.
-
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/index.html)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing(SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
-
-***
-
-
-### Support
-Tell people where they can go to for help (WhatsApp or Email).
-
-### Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.

@@ -27,10 +27,10 @@ comp30780_group2/
 │   # Main analysis notebooks by research question
 ├── 200_analysis/                         
 │   ├── 200_data_exploration/
-│   │   └── 01_heat_index_analysis.ipynb  # Weather-related heat index analysis
+│   │   ├── 201_binning_data/             # Weather metric binning process
+│   │   ├── 202_binned_data/
+│   │   └── 01_heat_index_analysis.ipynb
 │   ├── 210_rq1_technical/
-│   │   ├── 201_binning_data/                 # Cleaning steps for RQ1 datasets
-│   │   └── ../200_data_exploration/202_binned_data/             # Binning logic for technical variables
 │   ├── 220_rq2_discipline/
 │   └── 230_rq3_men_vs_women/
 │
